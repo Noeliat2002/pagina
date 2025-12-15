@@ -1,0 +1,37 @@
+:root {
+  --bg: #f6f9fc;
+  --primary: #0b6efd;
+  --accent: #ff7a59;
+  --text: #222226;
+}
+
+* {box-sizing: border-box;font-family: 'Segoe UI', Tahoma, sans-serif;color:var(--text)}
+body {background:var(--bg);margin:0;padding:20px}
+header {background:linear-gradient(90deg, rgba(11,110,253,0.12), rgba(255,122,89,0.06));padding:20px;border-radius:8px}
+header h1 {color:var(--primary);margin:0 0 6px}
+.lead {margin:0;color:#444}
+nav ul{list-style:none;padding:0;margin:10px 0 0;display:flex;gap:10px}
+nav a{color:var(--primary);text-decoration:none}
+
+main{margin-top:18px}
+section{background:white;padding:16px;border-radius:8px;margin-bottom:16px;box-shadow:0 1px 3px rgba(0,0,0,0.05)}
+article{padding:8px 0}
+
+h2{color:var(--accent);margin-top:0}
+h3{color:#333;margin-bottom:6px}
+
+p.small{font-size:0.9rem;color:#666}
+
+table{width:100%;border-collapse:collapse;margin-top:8px}
+thead th{background:var(--primary);color:white;padding:8px;text-align:left}
+tbody td{border:1px solid #e6e9ef;padding:8px}
+
+form{display:grid;gap:8px;max-width:420px}
+form input, form button{padding:8px;border-radius:6px;border:1px solid #cfd6e3}
+form button{background:var(--primary);color:white;border:none;cursor:pointer}
+
+video{display:block;margin-top:8px;border:1px solid #d0d7e6;border-radius:6px}
+
+footer{text-align:center;margin-top:12px;color:#666}
+
+@media (min-width:800px){body{padding:40px}video{max-width:80%}}
